@@ -45,11 +45,11 @@ The corrected file is written to:
 
 The original ZIP parts, historical payload index and v1.1.0 unpacking script are not modified.
 
-For exact historical reconstruction, use `scripts/unpack_revision_v110.py`. For the corrected v1.1.2 distribution, use `scripts/unpack_revision_v112.py`.
+For the corrected v1.1.2 distribution, use `scripts/unpack_revision_v112.py`.
 
 ## Archiving
 
-Version v1.1.2 supersedes v1.1.1 for the corrected S11 Part 2 table export and its documented reconstruction procedure. The earlier release remains available as a historical record.
+Version v1.1.2 supersedes v1.1.1 for the corrected S11 Part 2 table export and its documented reconstruction procedure. 
 The v1.1.2 archive is published on Zenodo:
 
 - Version-specific DOI: https://doi.org/10.5281/zenodo.24279260
