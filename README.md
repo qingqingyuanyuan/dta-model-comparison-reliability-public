@@ -91,21 +91,15 @@ The S11 Part 2 CSV is a document-table transcription, not an independently recom
 
 ## Unpacking and Reproducibility
 
-For exact historical v1.1.0 reconstruction, run:
-
-```bash
-python scripts/unpack_revision_v110.py --output ../dta_v110_materials
-```
-
-For the corrected v1.1.2 distribution, run:
+To unpack the v1.1.2 distribution, run:
 
 ```bash
 python scripts/unpack_revision_v112.py --output ../dta_v112_materials
 ```
 
-The original 69 ZIP parts and v1.1.0 payload index remain unchanged. The v1.1.2 unpacking script validates the historical payload and overlays the corrected 12-row S11 Part 2 CSV into the extracted output.
+The script validates the 69 bundled ZIP parts and the payload index, then applies the corrected 12-row S11 Part 2 table. The required materials are included in this repository under `revisions/v1.1.0/`; no separate historical repository or release download is required.
 
-Both scripts validate the original archive checksums and do not load weights, execute archived code or run training.
+The script verifies checksums and unpacks files without loading weights, executing archived code or running training.
 
 No third-party source structures, sequences or affinity labels are redistributed. Reconstruct labels and features from independently acquired upstream versions and exact membership records and hashes, as explained in the payload provenance documentation.
 
@@ -140,18 +134,15 @@ No equal-contribution designation is asserted in the current metadata.
 
 Citation metadata for this distribution is provided in [CITATION.cff](CITATION.cff).
 
-### Archive and Version Status
+### Current Archive
 
-The current public archival distribution is **v1.1.2**:
-
+- **Current archival version:** v1.1.2
 - **Version-specific DOI:** https://doi.org/10.5281/zenodo.24279260
 - **Concept DOI for this version series:** https://doi.org/10.5281/zenodo.24247402
 
-Please cite the version-specific DOI when referring to the v1.1.2 materials.
+Please cite the version-specific DOI for the v1.1.2 materials.
 
-The v1.0.1, v1.1.0 and v1.1.1 Zenodo records have been withdrawn; their DOIs resolve to tombstone pages. The v1.0.0 metadata record remains public, while access to its files is restricted.
-
-These historical access changes do not alter the v1.1.2 archive. Its scope remains 282 runs; the current manuscript includes 30 additional original-split bridge runs in Supplementary Data 1, for a total of 312 runs.
+The archived package covers 282 runs. The current manuscript includes 30 additional original-split KIBA bridge runs in Supplementary Data 1, giving 312 manuscript runs in total.
 ## License Scope
 
 Previously published v1.0.0/v1.0.1 material retains its original **CC BY 4.0** grant.
