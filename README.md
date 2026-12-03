@@ -8,7 +8,11 @@ Version v1.1.2 corrects the public export of Supplementary Table S11 Part 2, inc
 
 This is a correction to the existing reproducibility distribution. It does not represent additional experiments, new model training, or independent experimental replication.
 
-The manuscript evidence remains **282 runs**, organized into the following distinct layers:
+The version-specific v1.1.2 archive covers **282 runs**. The current revised manuscript additionally includes a **30-run original-split KIBA implementation bridge**, provided in the manuscript companion Supplementary Data 1, giving **312 manuscript runs in total**.
+
+**282 archival runs + 30 original-split bridge runs in Supplementary Data 1 = 312 manuscript runs.**
+
+The bridge runs are not included in the historical v1.1.2 archive. The following table describes the 282 archived runs:
 
 | Evidence layer | Runs | Scope |
 |---|---:|---|
@@ -18,7 +22,7 @@ The manuscript evidence remains **282 runs**, organized into the following disti
 | GPCR extension | 30 | One human GPCR Ki cohort/split; within-cohort cold-drug/cold-target retraining |
 | Protease extension | 60 | Two splits of one human protease Ki cohort; within-cohort retraining |
 
-Historical 36-run Adam exploration is auxiliary and **excluded** from the 282-run total.
+Historical 36-run Adam exploration remains auxiliary and is **excluded from both the 282-run archival total and the 312-run manuscript total**.
 
 ## Supplementary Table S11 — Part 2 Correction
 
@@ -52,8 +56,7 @@ Each replacement set contains three regime-pair comparisons for KIBA and three f
 
 The previous six-row export contained seedwise correlations for the original five-model set, rather than the required two replacement model sets.
 
-The correction changes the public table export and its documentation. The underlying 282-run evidence, training protocols, run-level results, and prediction data remain unchanged.
-
+The v1.1.2 correction changes the public table export and its documentation. The underlying 282 archived runs, training protocols, run-level results and prediction data remain unchanged. The current manuscript's additional 30-run bridge is provided separately in Supplementary Data 1.
 These CSVs are document-table transcriptions; their inclusion does not imply independent recomputation from raw record-level predictions.
 
 ## Scientific Scope and Limitations
@@ -137,25 +140,18 @@ No equal-contribution designation is asserted in the current metadata.
 
 Citation metadata for this distribution is provided in [CITATION.cff](CITATION.cff).
 
-### Archival References
+### Archive and Version Status
 
-Previously published research archives remain available:
+The current public archival distribution is **v1.1.2**:
 
-- **v1.0.0:** https://doi.org/10.5281/zenodo.22860429
-- **v1.0.1:** https://doi.org/10.5281/zenodo.24051010
-- **v1.1.1:** https://doi.org/10.5281/zenodo.24247403
+- **Version-specific DOI:** https://doi.org/10.5281/zenodo.24279260
+- **Concept DOI for this version series:** https://doi.org/10.5281/zenodo.24247402
 
-The v1.1.1 Zenodo record is a historical archive and does not contain the v1.1.2 S11 Part 2 correction.
+Please cite the version-specific DOI when referring to the v1.1.2 materials.
 
-The v1.1.2 version-specific Zenodo record is now published:
+The v1.0.1, v1.1.0 and v1.1.1 Zenodo records have been withdrawn; their DOIs resolve to tombstone pages. The v1.0.0 metadata record remains public, while access to its files is restricted.
 
-- **v1.1.2:** https://doi.org/10.5281/zenodo.24279260
-
-The v1.1.1 Zenodo record remains available as a historical archive and does not contain the v1.1.2 S11 Part 2 correction.
-
-**Concept DOI (all versions):** https://doi.org/10.5281/zenodo.24247402
-
-Use the version-specific DOI to cite v1.1.2. The Concept DOI resolves to the latest version and can be used to cite the complete version history.
+These historical access changes do not alter the v1.1.2 archive. Its scope remains 282 runs; the current manuscript includes 30 additional original-split bridge runs in Supplementary Data 1, for a total of 312 runs.
 ## License Scope
 
 Previously published v1.0.0/v1.0.1 material retains its original **CC BY 4.0** grant.
@@ -172,7 +168,9 @@ Peer-review correspondence, cover letters and private submission documents are n
 
 **Current repository revision:** v1.1.2
 
-**Evidence scope:** 282 runs
+**Archived v1.1.2 evidence:** 282 runs
+
+**Current manuscript evidence:** 312 runs, comprising 282 archival runs plus 30 original-split bridge runs provided in Supplementary Data 1.
 
 **Revision payload:** `revisions/v1.1.0/`
 
